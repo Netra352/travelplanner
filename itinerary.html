@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Travel Plan</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+.plan{
+width:350px;
+margin:80px auto;
+background:white;
+padding:25px;
+border-radius:8px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+.plan p{
+margin:8px 0;
+}
+
+h2{
+text-align:center;
+margin-top:40px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<div class="container">
+
+<h1>AI Travel Planner</h1>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="dashboard.html">Dashboard</a>
+</nav>
+
+</div>
+</header>
+
+<h2>Your Travel Plan</h2>
+
+<div class="plan">
+
+<h3 id="place"></h3>
+<p id="location"></p>
+<p id="cost"></p>
+<p id="days"></p>
+
+</div>
+
+<script>
+
+const params = new URLSearchParams(window.location.search);
+const destination = params.get("destination");
+
+document.getElementById("place").innerText = destination;
+
+if(destination=="Goa"){
+document.getElementById("location").innerText="Location: India";
+document.getElementById("cost").innerText="Estimated Cost: ₹10000";
+document.getElementById("days").innerText="Duration: 3 Days";
+}
+
+else if(destination=="Manali"){
+document.getElementById("location").innerText="Location: India";
+document.getElementById("cost").innerText="Estimated Cost: ₹12000";
+document.getElementById("days").innerText="Duration: 4 Days";
+}
+
+else if(destination=="Jaipur"){
+document.getElementById("location").innerText="Location: India";
+document.getElementById("cost").innerText="Estimated Cost: ₹8000";
+document.getElementById("days").innerText="Duration: 2 Days";
+}
+
+else if(destination=="Kerala"){
+document.getElementById("location").innerText="Location: Goa";
+document.getElementById("cost").innerText="Estimated Cost: ₹15000";
+document.getElementById("days").innerText="Duration: 5 Days";
+}
+
+</script>
+
+</body>
+</html>
